@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="100%" height="100%" rx="12" fill="#ffffff"/>
+  <g fill="#eef8ff">
+    <circle cx="120" cy="80" r="56" />
+    <rect x="220" y="60" width="320" height="200" rx="14"/>
+  </g>
+  <text x="50%" y="320" text-anchor="middle" fill="#89baf0" font-family="Segoe UI, Inter, Arial" font-size="20">Placeholder image 3</text>
+</svg>
